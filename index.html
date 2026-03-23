@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>Aviones</title>
+<title>Aviones Flexbox</title>
 
 <link rel="stylesheet" href="styles.css">
 
@@ -11,27 +11,36 @@
 <body>
 
 <header>
-    <h1>✈️ Mundo de los Aviones</h1>
+    <h1>✈️ Aviones del Mundo</h1>
 </header>
 
-<section>
-    <h2>¿Qué es un avión?</h2>
-    <p>
-        Un avión es un medio de transporte aéreo que permite viajar largas distancias rápidamente.
-    </p>
-</section>
+<nav class="menu">
+    <a href="#">Inicio</a>
+    <a href="#">Tipos</a>
+    <a href="#">Historia</a>
+</nav>
 
-<section>
-    <h2>Tipos de aviones</h2>
-    <ul>
-        <li>Aviones comerciales</li>
-        <li>Aviones militares</li>
-        <li>Aviones privados</li>
-    </ul>
+<section class="contenedor">
+
+    <div class="card">
+        <h2>Avión Comercial</h2>
+        <p>Transporta pasajeros largas distancias.</p>
+    </div>
+
+    <div class="card">
+        <h2>Avión Militar</h2>
+        <p>Usado para defensa y combate.</p>
+    </div>
+
+    <div class="card">
+        <h2>Avión Privado</h2>
+        <p>Uso personal o empresarial.</p>
+    </div>
+
 </section>
 
 <footer>
-    Página básica CSS — Rajiv
+    Página con Flexbox — Rajiv
 </footer>
 
 </body>

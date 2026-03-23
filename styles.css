@@ -3,26 +3,43 @@ body{
     margin: 0;
 }
 
-.contenedor{
-    color: blue;
+header{
+    background: navy;
+    color: white;
     text-align: center;
-    border: 3px solid black;
     padding: 20px;
 }
 
-.contenedor p{
-    font-size: 20px;
-    border: inherit;
+.menu{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: lightblue;
+    padding: 10px;
 }
 
-.especial{
-    color: red;
+.menu a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.contenedor{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.card{
+    border: 2px solid black;
+    padding: 15px;
+    width: 200px;
     text-align: center;
-    margin-top: 20px;
 }
 
-.especial p{
-    color: initial;
-    border: 2px dashed green;
+footer{
+    background: black;
+    color: white;
+    text-align: center;
     padding: 10px;
 }
