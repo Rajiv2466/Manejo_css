@@ -1,0 +1,30 @@
+body{
+    background-color: lightblue;
+    font-family: Arial;
+    margin: 0;
+}
+
+header{
+    background-color: rgb(114, 156, 201);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+section{
+    margin: 20px;
+    padding: 15px;
+    background-color: white;
+    border: 2px solid black;
+}
+
+h2{
+    color: darkblue;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
